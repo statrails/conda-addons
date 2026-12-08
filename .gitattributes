@@ -1,2 +1,3 @@
 *.conda binary
 *.zst binary
+*.json -text
