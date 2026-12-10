@@ -18,6 +18,7 @@ channels = ["conda-forge", "https://statrails.github.io/conda-addons"]
 |---|---|---|---|
 | `r-survrm2` | 1.0_5 (CRAN survRM2 1.0-5) | https://CRAN.R-project.org/package=survRM2 | GPL-2.0-only |
 | `r-ratesci` | 1.1.1 (CRAN ratesci 1.1.1) | https://CRAN.R-project.org/package=ratesci | GPL-3.0-or-later |
+| `r-rbmi` | 1.7.1 (CRAN rbmi 1.7.1) | https://CRAN.R-project.org/package=rbmi | Apache-2.0 |
 
 Every package here is an unmodified build of a public upstream release. The
 recipe that built each one is in `recipes/`, and it names the exact upstream
